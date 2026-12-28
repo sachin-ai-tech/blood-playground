@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>blood-playground — try the Blood programming language</title>
+<meta name="description" content="A professional open-source playground for the Blood programming language: verified examples, syntax highlighting, shareable code links. No server, code never leaves your browser.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 5 C50 5 15 45 15 65 a35 35 0 0 0 70 0 C85 45 50 5 50 5z' fill='%23e5484d'/%3E%3C/svg%3E">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg class="drop" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 5 C50 5 15 45 15 65 a35 35 0 0 0 70 0 C85 45 50 5 50 5z" fill="#e5484d"/></svg>
+    <div>
+      <h1>blood-playground</h1>
+      <p>Try the <a href="https://blood-lang.org">Blood</a> programming language — verified examples, shareable links, no server.</p>
+    </div>
+  </div>
+  <div class="badges">
+    <span class="badge">Blood v0.0.25 pinned</span>
+    <span class="badge warn">Blood is pre-alpha</span>
+    <a class="badge link" href="https://github.com/sachin-ai-tech/blood-playground">GitHub</a>
+  </div>
+</header>
+
+<main>
+  <div class="toolbar">
+    <label for="picker">Example</label>
+    <select id="picker"></select>
+    <button id="run" class="primary">Run example</button>
+    <button id="share">Share link</button>
+    <button id="copy">Copy code</button>
+    <button id="download">Download .blood</button>
+  </div>
+  <p id="status" class="status"></p>
+
+  <section class="panes">
+    <div class="editor-wrap">
+      <pre id="gutter" aria-hidden="true"></pre>
+      <div class="code-stack">
+        <pre id="highlight" aria-hidden="true"></pre>
+        <textarea id="editor" spellcheck="false" aria-label="Blood code editor"></textarea>
+      </div>
+    </div>
+    <div class="console-wrap">
+      <div class="console-head">Output</div>
+      <pre id="output"></pre>
+    </div>
+  </section>
+
+  <section class="notes">
+    <h2>How execution works — honestly</h2>
+    <p>
+      Bundled examples show their <strong>verified expected output</strong>, derived from the
+      official Blood guide and starter examples (pinned to Blood v0.0.25). This page does
+      <strong>not</strong> compile Blood in your browser yet, and it will never fake output for
+      edited code. Blood does compile to WebAssembly
+      (<code>blood build app.main --target wasm32-wasip1</code>, needs <code>wasm-ld</code>),
+      so real in-browser execution is the roadmap — it needs the compiler itself, or
+      precompiled example modules, shipped with the page.
+    </p>
+    <h2>Run Blood for real</h2>
+    <pre class="shell">curl -fsSL https://blood-lang.org/install.sh | sh
+export PATH="$HOME/.blood/bin:$PATH"
+blood new hello &amp;&amp; cd hello
+blood test
+blood run</pre>
+    <p>
+      Your code never leaves this page: share links carry the code inside the URL itself.
+      Unofficial community project — not affiliated with Anomaly. Blood is early pre-alpha
+      and will change a lot before 1.0.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <span>MIT © 2026 Sachin</span>
+  <a href="https://github.com/anomalyco/blood">anomalyco/blood</a>
+  <a href="https://blood-lang.org">blood-lang.org</a>
+</footer>
+
+<script src="examples.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
