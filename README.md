@@ -58,6 +58,8 @@ No build step, no dependencies. GitHub Pages: Settings → Pages → deploy from
 
 ## Run Blood for real
 
+> This runs Blood's official installer script. If you prefer, download `install.sh` first, read it, then run it.
+
 ```sh
 curl -fsSL https://blood-lang.org/install.sh | sh
 export PATH="$HOME/.blood/bin:$PATH"

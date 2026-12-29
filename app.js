@@ -15,7 +15,11 @@ function encodeShare(code) {
   return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
 
+const MAX_SHARE_CHARS = 100000;
+
 function decodeShare(text) {
+  // A crafted share link must not freeze the visitor's tab.
+  if (text.length > MAX_SHARE_CHARS) throw new Error("shared code too large");
   const b64 = text.replace(/-/g, "+").replace(/_/g, "/");
   const bin = atob(b64 + "=".repeat((4 - (b64.length % 4)) % 4));
   const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
@@ -34,7 +38,8 @@ const TYPES = [
 ];
 
 function escapeHtml(s) {
-  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 }
 
 function highlight(code) {

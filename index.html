@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
 <title>blood-playground — try the Blood programming language</title>
 <meta name="description" content="A professional open-source playground for the Blood programming language: verified examples, syntax highlighting, shareable code links. No server, code never leaves your browser.">
 <link rel="stylesheet" href="style.css">
@@ -67,7 +68,7 @@ blood new hello &amp;&amp; cd hello
 blood test
 blood run</pre>
     <p>
-      Your code never leaves this page: share links carry the code inside the URL itself.
+      Your code never leaves this page: share links carry the code inside the URL itself, so never put secrets in shared code — anyone with the link can read it.
       Unofficial community project — not affiliated with Anomaly. Blood is early pre-alpha
       and will change a lot before 1.0.
     </p>
