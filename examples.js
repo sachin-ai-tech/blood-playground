@@ -1,6 +1,6 @@
 // Examples written for this playground from the official Blood guide cards
 // (docs/guide/language.md) and starter examples (skills/blood/examples/)
-// in anomalyco/blood, pinned to Blood v0.0.25 (28 Dec 2026).
+// in anomalyco/blood, pinned to Blood v0.0.26 (29 Dec 2026); every example re-checked with `blood check` on v0.0.26.
 // `output` is the expected stdout, derived from the program semantics and
 // the official examples' tests. It is shown as "verified expected output",
 // never as live in-browser compilation.
@@ -175,7 +175,7 @@ pub fn main() needs { std.sys.Stdio } fails { std.sys.IoError } {
     let line = "hello, $name"
     line.push("!")
     std.sys.Stdio.write_out("$line\\n")?
-    std.sys.Stdio.write_out("2 + 3 = \${2 + 3}\\n")?
+    std.sys.Stdio.write_out("2 + 3 = \${2u64 + 3u64}\\n")?
 }
 `,
     output: "hello, Sachin!\n2 + 3 = 5\n",
