@@ -72,4 +72,16 @@ check("honest execution labelling present", () => {
   assert(app.includes("will not fake"));
 });
 
+
+check("highlighter escapes script/img payloads", () => {
+  for (const payload of ["<script>alert(1)</script>", '"><img src=x onerror=alert(1)>']) {
+    const html = highlight(payload);
+    assert(!html.includes("<script") && !html.includes("<img"), "payload leaked: " + payload);
+  }
+});
+
+check("oversized share link rejected", () => {
+  assert.throws(() => decodeShare("A".repeat(100001)));
+});
+
 console.log(`\n${passed} checks passed`);
