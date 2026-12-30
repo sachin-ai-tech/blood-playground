@@ -7,7 +7,7 @@ A professional open-source playground for the [Blood programming language](https
 highlighting, shareable code links, and zero server — your code never leaves your browser.
 
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
-![Blood](https://img.shields.io/badge/Blood-v0.0.27%20pinned-red)
+![Blood](https://img.shields.io/badge/Blood-v0.0.28%20pinned-red)
 ![Static](https://img.shields.io/badge/static-GitHub%20Pages%20ready-blue)
 
 **Live demo:** https://sachin-ai-tech.github.io/blood-playground/ *(once GitHub Pages is enabled on this repo)*
@@ -17,8 +17,8 @@ highlighting, shareable code links, and zero server — your code never leaves y
 - **11 verified examples** — hello, loops, structs, enums/match, Option, Vec, strings,
   defer, tests, effects. Each is written from the official Blood guide cards
   (`docs/guide/language.md`) and starter examples (`skills/blood/examples/`), pinned to
-  **Blood v0.0.27**, with its source named in the UI. Every example was
-  re-checked with `blood check` on v0.0.27 (30 Dec 2026).
+  **Blood v0.0.28**, with its source named in the UI. Every example was
+  re-checked with `blood check` on v0.0.28 (30 Dec 2026).
 - **Editor** with line numbers, Blood syntax highlighting, Tab support, Ctrl/Cmd+Enter to run.
 - **Share links** — code travels inside the URL hash; no account, no server, no tracking.
 - **Copy / download `.blood`** to run your code for real locally.
@@ -71,7 +71,7 @@ blood run
 ## Limits
 
 - **Blood is early pre-alpha** and will change a lot, with no backward compatibility
-  before 1.0. Examples are pinned to v0.0.27 and may need updates per release.
+  before 1.0. Examples are pinned to v0.0.28 and may need updates per release.
 - Example outputs are verified expected outputs, not live compilation (see above).
 - Windows Blood support is experimental upstream.
 
