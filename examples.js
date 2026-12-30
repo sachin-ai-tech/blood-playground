@@ -1,6 +1,6 @@
 // Examples written for this playground from the official Blood guide cards
 // (docs/guide/language.md) and starter examples (skills/blood/examples/)
-// in anomalyco/blood, pinned to Blood v0.0.27 (30 Dec 2026); every example re-checked with `blood check` on v0.0.27.
+// in anomalyco/blood, pinned to Blood v0.0.28 (30 Dec 2026); every example re-checked with `blood check` on v0.0.28.
 // `output` is the expected stdout, derived from the program semantics and
 // the official examples' tests. It is shown as "verified expected output",
 // never as live in-browser compilation.
