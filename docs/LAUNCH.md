@@ -7,7 +7,7 @@ Professional open-source playground for the Blood programming language: 11 verif
 blood, blood-lang, playground, programming-language, webassembly, wasm, static-site, github-pages, code-editor, open-source
 
 ## Honest claims only
-- Blood is new and pre-alpha (v0.0.27 pinned); examples verified from official guide/examples.
+- Blood is new and pre-alpha (v0.0.28 pinned); examples verified from official guide/examples.
 - v1 shows verified expected output; it does not compile Blood in the browser yet, and says so.
 - Other community playgrounds exist; never claim first/only/best.
 - Sachin posts himself, one post per venue, no spam.
@@ -22,7 +22,7 @@ Open source: github.com/sachin-ai-tech/blood-playground
 ## Reddit post (r/programminglanguages or Blood community)
 Title: I built an open-source playground for Blood (verified examples, share links, no server)
 
-Blood (Anomaly's new language) compiles to native + WebAssembly and is moving very fast. I wanted a clean static playground: editor with Blood syntax highlighting, 11 examples verified against the official guide (pinned to v0.0.27), share links with code in the URL, download .blood to run locally.
+Blood (Anomaly's new language) compiles to native + WebAssembly and is moving very fast. I wanted a clean static playground: editor with Blood syntax highlighting, 11 examples verified against the official guide (pinned to v0.0.28), share links with code in the URL, download .blood to run locally.
 
 Honest limit: v1 does not compile in the browser yet — examples show verified expected output, labelled as such. Blood builds to wasm32-wasip1 / wasm32-unknown today, so precompiled modules or compiler-in-WASM is the roadmap. PRs welcome.
 
