@@ -2,7 +2,7 @@
 //
 // Honest execution model (v1):
 // - The bundled examples show their *verified expected output* (derived from
-//   the official Blood guide/examples, pinned to Blood v0.0.26). This page
+//   the official Blood guide/examples, pinned to Blood v0.0.27). This page
 //   does NOT compile Blood in the browser and never pretends to.
 // - Edited / arbitrary code: use "Download .blood" + the local commands shown,
 //   or share it with a link. In-browser compilation needs the Blood compiler
@@ -129,7 +129,7 @@ if (typeof document !== "undefined") {
     if (current && editor.value === current.code) {
       output.textContent =
         "$ blood run\n" + current.output +
-        "\n— verified expected output (Blood v0.0.26, official guide/examples).\n" +
+        "\n— verified expected output (Blood v0.0.27, official guide/examples).\n" +
         "  This page does not compile Blood in your browser yet; see README.";
     } else {
       output.textContent =
